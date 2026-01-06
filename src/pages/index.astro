@@ -1,16 +1,33 @@
 ---
+import RouteRouletteIsland from "../components/RouteRouletteIsland.tsx";
+import "../styles/global.css";
+import astroConfig from "../../astro.config";
 
+const url = astroConfig.base
 ---
 
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+<head>
+    <meta charset="UTF-8" />
+    <title>Route Roulette</title>
+
+    <title>AC Transit Cut Roulette — What Would a 37% Cut in Funding Look Like?</title>
+    <meta name="description" content="Spin the wheel and see routes that might disappear. Cuts this deep could leave you or your neighbors without reliable transit to work, school, healthcare, and daily essentials across the East Bay.">
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={url} />
+    <meta property="og:title" content="AC Transit Cut Roulette — What Would a 37% Cut in Funding Look Like?" />
+    <meta property="og:description" content="Spin the wheel and see routes that might disappear. Cuts this deep could leave you or your neighbors without reliable transit to work, school, healthcare, and daily essentials across the East Bay." />
+    <meta property="og:site_name" content="AC Transit Cut Roulette" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:url" content={url} />
+    <meta name="twitter:title" content="AC Transit Cut Roulette — What Would a 37% Cut in Funding Look Like?" />
+    <meta name="twitter:description" content="Spin the wheel and see routes that might disappear. Cuts this deep could leave you or your neighbors without reliable transit to work, school, healthcare, and daily essentials across the East Bay." />
+</head>
+<body class="min-h-screen bg-slate-900 text-slate-50">
+<main class="h-screen">
+    <RouteRouletteIsland client:only />
+</main>
+</body>
 </html>
